@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dino Runner</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <h1 class="title">Dino Runner</h1>
+    <section class="game-shell">
+      <div class="hud">
+        <p id="hint" class="hint">Press Space or Tap to Start</p>
+        <p class="scoreboard">
+          <span>Score: <strong id="score">0</strong></span>
+          <span>High: <strong id="highScore">0</strong></span>
+        </p>
+      </div>
+
+      <div id="game" class="game" aria-label="Dino game area">
+        <div id="dino" class="dino" aria-hidden="true"></div>
+        <div id="obstacleLayer" class="obstacle-layer" aria-hidden="true"></div>
+        <div class="ground" aria-hidden="true"></div>
+
+        <div id="overlay" class="overlay hidden" role="status" aria-live="polite">
+          <p class="game-over">Game Over</p>
+          <button id="restartBtn" type="button">Restart</button>
+          <p class="restart-help">Press R or Space to play again</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
